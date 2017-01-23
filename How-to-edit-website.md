@@ -22,4 +22,5 @@ hugo new news/<title_of_your_announcement>
 ```
 This creates a new markdown file .md in ``` <local_folder>/content/news/ ```. You can edit the file using any editor of your choice, using markdown format (see for example [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for how to format things). 
 
+  - BASIC: To edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local_folder>/content/``` ). 
  
