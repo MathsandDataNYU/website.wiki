@@ -27,5 +27,11 @@ Once you are done editing, type ```madpublish```.
   - BASIC: To edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local_folder>/content/``` ). Once you are done editing, type ```madpublish```.
 
 
+  - BASIC: To create a new subpage that is accessible from the sidebar, do
+```
+hugo new <title_of_your_subpage> 
+```
+and follow the previous instructions. 
+
 
  
