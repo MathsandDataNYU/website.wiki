@@ -3,6 +3,8 @@ How to edit website:
 
   - Download Hugo [here](https://gohugo.io/overview/quickstart/)
 
+  - Clone this repository locally. 
+
   - Add this line to your ~/.bashrc (assuming mac os x or linux): 
 
 ``` 
