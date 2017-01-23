@@ -5,6 +5,8 @@ How to edit website:
 
   - Add this line to your ~/.bashrc (assuming mac os x or linux): 
 
-``` alias madpublish='cd ~/Documents/madsite/public && (cd ..; hugo ) && git add --all && git commit -m "update" && git push -f origin gh-pages' ```
+``` 
+alias madpublish='cd ~/Documents/madsite/public && (cd ..; hugo ) && git add --all && git commit -m "update" && git push -f origin gh-pages' 
+```
 
  
