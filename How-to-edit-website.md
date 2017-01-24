@@ -1,6 +1,6 @@
 ### Prerequisites:
 
-  - Download Hugo [here](https://gohugo.io/overview/quickstart/)
+  - Download Hugo [here](https://gohugo.io/overview/quickstart/).
 
   - Clone the web repository locally (for example in ~/Documents/madsite):
 
