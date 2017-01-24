@@ -12,8 +12,12 @@ In the following, we refer as ```<local>``` to the local folder (``` <local>=~/D
 
 ### BASIC Creation of a new post
 
-First pull the latest changes to your local folder by typing ```./madpull.sh``` from ```<local>```.
-Then you simply type
+First pull the latest changes to your local folder by typing 
+
+```
+./madpull.sh
+``` 
+from ```<local>```. Then you simply type
 
 ```
 hugo new news/<title_of_your_announcement> 
@@ -21,12 +25,23 @@ hugo new news/<title_of_your_announcement>
 
 from ```<local>```. This creates a new markdown file .md in ``` <local>/content/news/ ```. You can edit the file using any editor of your choice, using markdown format (see for example [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for how to format things). 
 
-Once you are done editing, type ```./madpush.sh "your awesome update" ``` from ```<local>```. This script synchronizes your changes to the remote repository, creates the html frontend and updates the visible site. An optional argument is the update message, but it is good practice to keep things under control.
+Once you are done editing, type 
+
+```
+./madpush.sh "your awesome update" 
+```
+
+from ```<local>```. This script synchronizes your changes to the remote repository, creates the html frontend and updates the visible site. An optional argument is the update message, but it is good practice to keep things under control.
 
 ### BASIC: Edit an existing page 
 
-First pull the latest changes to your local folder by typing ```./madpull.sh``` from ```<local>```.
-Then to edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
+First pull the latest changes to your local folder by typing 
+
+```
+./madpull.sh
+```
+
+from ```<local>```. Then to edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
 
 ### BASIC: To create a new subpage that is accessible from the sidebar
 
