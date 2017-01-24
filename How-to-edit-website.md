@@ -1,5 +1,3 @@
-### How to edit website:
-
 ### Prerequisites:
 
   - Download Hugo [here](https://gohugo.io/overview/quickstart/)
