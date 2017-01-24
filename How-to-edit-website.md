@@ -1,5 +1,6 @@
-How to edit website:
+### How to edit website:
 
+### Prerequisites:
 
   - Download Hugo [here](https://gohugo.io/overview/quickstart/)
 
@@ -11,7 +12,9 @@ git clone git@github.com:MathsandDataNYU/website.git <your_local_folder>
 
 In the following, we refer to ```<local>``` the local folder (``` <local>=~/Documents/madsite``` is a good choice!).
 
-  - BASIC: To create a new post, you simply do 
+### BASIC Creation of a new post
+
+You simply type
 
 ```
 hugo new news/<title_of_your_announcement> 
@@ -21,9 +24,13 @@ from ```<local>```. This creates a new markdown file .md in ``` <local>/content/
 
 Once you are done editing, type ```./madpush.sh``` from ```<local>```.
 
-  - BASIC: To edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
+ ### BASIC: Edit an existing page 
 
-  - BASIC: To create a new subpage that is accessible from the sidebar, do
+(for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
+
+### BASIC: To create a new subpage that is accessible from the sidebar
+
+Type
 ```
 hugo new <title_of_your_subpage> 
 ```
