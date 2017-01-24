@@ -20,10 +20,12 @@ First pull the latest changes to your local folder by typing
 from ```<local>```. Then you simply type
 
 ```
-hugo new news/<title_of_your_announcement> 
+hugo new news/<title_of_your_announcement>.md 
 ```
 
 from ```<local>```. This creates a new markdown file .md in ``` <local>/content/news/ ```. You can edit the file using any editor of your choice, using markdown format (see for example [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for how to format things). 
+
+**Important**: by default each post is linked from the sidebar. To keep things clean, please remove the line ```menu = "main"``` from the header. 
 
 Once you are done editing, type 
 
@@ -47,7 +49,7 @@ from ```<local>```. Then to edit an existing page (for example seminar, people, 
 
 Type
 ```
-hugo new <title_of_your_subpage> 
+hugo new <title_of_your_subpage>.md 
 ```
 and follow the previous instructions. 
 
