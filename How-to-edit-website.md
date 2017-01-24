@@ -20,7 +20,7 @@ hugo new news/<title_of_your_announcement>
 
 from ```<local>```. This creates a new markdown file .md in ``` <local>/content/news/ ```. You can edit the file using any editor of your choice, using markdown format (see for example [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for how to format things). 
 
-Once you are done editing, type ```./madpush.sh``` from ```<local>```.
+Once you are done editing, type ```./madpush.sh "your awesome update" ``` from ```<local>```. This script synchronizes your changes to the remote repository, creates the html frontend and updates the visible site. An optional argument is the update message, but it is good practice to keep things under control.
 
 ### BASIC: Edit an existing page 
 
