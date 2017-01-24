@@ -12,7 +12,8 @@ In the following, we refer as ```<local>``` to the local folder (``` <local>=~/D
 
 ### BASIC Creation of a new post
 
-You simply type
+First pull the latest changes to your local folder by typing ```./madpull.sh``` from ```<local>```.
+Then you simply type
 
 ```
 hugo new news/<title_of_your_announcement> 
@@ -24,7 +25,8 @@ Once you are done editing, type ```./madpush.sh "your awesome update" ``` from `
 
 ### BASIC: Edit an existing page 
 
-(for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
+First pull the latest changes to your local folder by typing ```./madpull.sh``` from ```<local>```.
+Then to edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
 
 ### BASIC: To create a new subpage that is accessible from the sidebar
 
