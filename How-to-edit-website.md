@@ -10,6 +10,12 @@ git clone https://github.com/MathsandDataNYU/web <your_local_folder>
 
 In the following, we refer as ```<local>``` to the local folder (``` <local>=~/Documents/madsite``` is a good choice!).
 
+  - Clone the public web repository locally. From ```<local>```, type
+
+```
+git submodule add https://github.com/MathsandDataNYU/website public
+```
+
 ### BASIC Creation of a new post
 
 First pull the latest changes to your local folder by typing 
