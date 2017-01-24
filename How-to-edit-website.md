@@ -22,7 +22,7 @@ from ```<local>```. This creates a new markdown file .md in ``` <local>/content/
 
 Once you are done editing, type ```./madpush.sh``` from ```<local>```.
 
- ### BASIC: Edit an existing page 
+### BASIC: Edit an existing page 
 
 (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
 
