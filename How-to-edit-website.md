@@ -9,23 +9,19 @@ How to edit website:
 git clone git@github.com:MathsandDataNYU/website.git <your_local_folder> 
 ```
 
-  - Add this line to your ~/.bashrc (assuming mac os x or linux and that you used the default local folder choice): 
-
-``` 
-alias madpublish='cd ~/Documents/madsite/public && (cd ..; hugo ) && git add --all && git commit -m "update" && git push -f origin gh-pages' 
-```
+In the following, we refer to ```<local>``` the local folder (``` <local>=~/Documents/madsite``` is a good choice!).
 
   - BASIC: To create a new post, you simply do 
 
 ```
 hugo new news/<title_of_your_announcement> 
 ```
-This creates a new markdown file .md in ``` <local_folder>/content/news/ ```. You can edit the file using any editor of your choice, using markdown format (see for example [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for how to format things). 
 
-Once you are done editing, type ```madpublish```.
+from ```<local>```. This creates a new markdown file .md in ``` <local>/content/news/ ```. You can edit the file using any editor of your choice, using markdown format (see for example [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for how to format things). 
 
-  - BASIC: To edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local_folder>/content/``` ). Once you are done editing, type ```madpublish```.
+Once you are done editing, type ```./madpush.sh``` from ```<local>```.
 
+  - BASIC: To edit an existing page (for example seminar, people, etc), simply edit the corresponding .md file (which is always in ```<local>/content/``` ). Once you are done editing, type  ```./madpush.sh``` from ```<local>```.
 
   - BASIC: To create a new subpage that is accessible from the sidebar, do
 ```
