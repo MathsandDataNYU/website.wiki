@@ -2,13 +2,13 @@
 
   - Download Hugo [here](https://gohugo.io/overview/quickstart/)
 
-  - Clone this repository locally (for example in ~/Documents/madsite):
+  - Clone the web repository locally (for example in ~/Documents/madsite):
 
 ```
-git clone git@github.com:MathsandDataNYU/website.git <your_local_folder> 
+git clone https://github.com/MathsandDataNYU/web <your_local_folder> 
 ```
 
-In the following, we refer to ```<local>``` the local folder (``` <local>=~/Documents/madsite``` is a good choice!).
+In the following, we refer as ```<local>``` to the local folder (``` <local>=~/Documents/madsite``` is a good choice!).
 
 ### BASIC Creation of a new post
 
