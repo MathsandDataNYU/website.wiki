@@ -1,4 +1,4 @@
-### Prerequisites:
+### Prerequisites: (only do once)
 
   - Download Hugo [here](https://gohugo.io/overview/quickstart/).
 
