@@ -13,7 +13,7 @@ In the following, we refer as ```<local>``` to the local folder (``` <local>=~/D
   - Clone the public web repository locally. From ```<local>```, type
 
 ```
-git submodule add https://github.com/MathsandDataNYU/website public
+git clone https://github.com/MathsandDataNYU/website public
 ```
 
 ### BASIC Creation of a new post
